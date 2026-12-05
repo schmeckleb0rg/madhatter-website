@@ -60,7 +60,7 @@ export default async function ComingSoonPage() {
       <div className="relative z-10 flex flex-col items-center text-center px-6 py-12">
         {/* Logo */}
         <Image
-          src="/MH LOGO.png"
+          src="/MH LOGO 2.png"
           alt="MadHatter Comedy Club"
           width={280}
           height={210}
@@ -74,7 +74,7 @@ export default async function ComingSoonPage() {
         </h1>
 
         <p className="font-display text-2xl sm:text-3xl md:text-4xl font-light text-white/90 max-w-md leading-relaxed">
-          Chicago&apos;s newest comedy experience
+          Chicago&apos;s newest art experience
         </p>
 
         {/* Divider */}
