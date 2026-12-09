@@ -54,6 +54,7 @@ const navGroups: NavGroup[] = [
       { href: "/admin/staff", label: "Staff" },
       { href: "/admin/patrons", label: "Patrons" },
       { href: "/admin/gallery", label: "Gallery" },
+      { href: "/admin/mh-gallery", label: "MH Gallery" },
       { href: "/admin/slideshow", label: "Slideshow" },
     ],
   },

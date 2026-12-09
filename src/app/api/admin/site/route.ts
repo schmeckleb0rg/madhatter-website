@@ -39,6 +39,14 @@ const schema = z.object({
   social_youtube: z.string().max(500).optional(),
   // Slideshow speed
   slideshow_speed: z.string().max(10).optional(),
+  // MH Gallery images
+  gallery_hero_image: z.string().max(1000).optional(),
+  gallery_exp_comedy_image: z.string().max(1000).optional(),
+  gallery_exp_piano_image: z.string().max(1000).optional(),
+  gallery_exp_art_image: z.string().max(1000).optional(),
+  gallery_exp_studios_image: z.string().max(1000).optional(),
+  gallery_exp_experiences_image: z.string().max(1000).optional(),
+  gallery_second_chances_image: z.string().max(1000).optional(),
 });
 
 export async function GET() {
