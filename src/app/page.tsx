@@ -349,7 +349,7 @@ function SectionDivider() {
 }
 
 function GoldRule() {
-  return <div className="w-24 h-px bg-gold/30 mx-auto my-12 md:my-16" />;
+  return <div className="w-24 h-px bg-gold/30 mx-auto my-4 md:my-6" />;
 }
 
 /* ─── Experience Card ─── */
@@ -499,7 +499,7 @@ export default async function MadHatterPage() {
       </div>
 
       {/* ═══ A VISION BIGGER THAN OURSELVES ═══ */}
-      <section className="px-6 py-20 md:py-32">
+      <section className="px-6 py-12 md:py-16">
         <div className="max-w-3xl mx-auto">
           <p className="font-mono text-[10px] tracking-[0.35em] uppercase text-gold/60 mb-8 text-center">
             A Vision Bigger Than Ourselves
@@ -513,7 +513,7 @@ export default async function MadHatterPage() {
       <GoldRule />
 
       {/* ═══ WHERE IT BEGAN ═══ */}
-      <section className="px-6 py-20 md:py-28">
+      <section className="px-6 py-12 md:py-16">
         <div className="max-w-3xl mx-auto">
           <p className="font-mono text-[10px] tracking-[0.35em] uppercase text-gold/60 mb-8 text-center">
             Where It Began
@@ -527,7 +527,7 @@ export default async function MadHatterPage() {
       <GoldRule />
 
       {/* ═══ TALENT IS EVERYWHERE ═══ */}
-      <section className="px-6 py-20 md:py-28">
+      <section className="px-6 py-12 md:py-16">
         <div className="max-w-3xl mx-auto">
           <h2 className="font-display text-2xl sm:text-3xl md:text-4xl font-light text-center mb-10 leading-tight">
             Talent Is Everywhere.<br />
@@ -542,7 +542,7 @@ export default async function MadHatterPage() {
       <GoldRule />
 
       {/* ═══ DATE NIGHT ═══ */}
-      <section className="px-6 py-20 md:py-28">
+      <section className="px-6 py-12 md:py-16">
         <div className="max-w-3xl mx-auto">
           <p className="font-mono text-[10px] tracking-[0.35em] uppercase text-gold/60 mb-8 text-center">
             Chicago&apos;s Ultimate Date-Night Destination
@@ -556,7 +556,7 @@ export default async function MadHatterPage() {
       <GoldRule />
 
       {/* ═══ FIVE CONNECTED EXPERIENCES ═══ */}
-      <section className="px-6 py-20 md:py-32">
+      <section className="px-6 py-12 md:py-16">
         <div className="max-w-5xl mx-auto">
           <p className="font-mono text-[10px] tracking-[0.35em] uppercase text-gold/60 mb-4 text-center">
             One Destination
@@ -587,7 +587,7 @@ export default async function MadHatterPage() {
       <GoldRule />
 
       {/* ═══ BY NIGHT / BY DAY ═══ */}
-      <section className="px-6 py-20 md:py-28">
+      <section className="px-6 py-12 md:py-16">
         <div className="max-w-3xl mx-auto text-center">
           <h2 className="font-display text-2xl sm:text-3xl md:text-4xl font-light leading-tight mb-4">
             By Night, an Entertainment Destination.
@@ -604,7 +604,7 @@ export default async function MadHatterPage() {
       <GoldRule />
 
       {/* ═══ ARTHUR J. WILLIAMS JR. ═══ */}
-      <section className="px-6 py-20 md:py-28">
+      <section className="px-6 py-12 md:py-16">
         <div className="max-w-3xl mx-auto">
           <p className="font-mono text-[10px] tracking-[0.35em] uppercase text-gold/60 mb-4 text-center">
             The Power of Second Chances
@@ -621,7 +621,7 @@ export default async function MadHatterPage() {
       <GoldRule />
 
       {/* ═══ KEEPING CHICAGO TALENT ═══ */}
-      <section className="px-6 py-20 md:py-28">
+      <section className="px-6 py-12 md:py-16">
         <div className="max-w-3xl mx-auto">
           <h2 className="font-display text-2xl sm:text-3xl md:text-4xl font-light text-center mb-10 leading-tight">
             Keeping Chicago Talent<br />
@@ -656,7 +656,7 @@ We want those connections to happen naturally at Mad Hatter.`)}
       <GoldRule />
 
       {/* ═══ COLLABORATION OVER COMPETITION ═══ */}
-      <section className="px-6 py-20 md:py-28">
+      <section className="px-6 py-12 md:py-16">
         <div className="max-w-3xl mx-auto">
           <h2 className="font-display text-2xl sm:text-3xl md:text-4xl font-light text-center mb-10 leading-tight">
             Collaboration Over Competition
@@ -670,7 +670,7 @@ We want those connections to happen naturally at Mad Hatter.`)}
       <GoldRule />
 
       {/* ═══ A SUCCESSFUL BUSINESS WITH A GREATER PURPOSE ═══ */}
-      <section className="px-6 py-20 md:py-28">
+      <section className="px-6 py-12 md:py-16">
         <div className="max-w-3xl mx-auto">
           <p className="font-mono text-[10px] tracking-[0.35em] uppercase text-gold/60 mb-8 text-center">
             A Successful Business With a Greater Purpose
@@ -684,7 +684,7 @@ We want those connections to happen naturally at Mad Hatter.`)}
       <GoldRule />
 
       {/* ═══ INVESTING IN THE COMMUNITY ═══ */}
-      <section className="px-6 py-20 md:py-28">
+      <section className="px-6 py-12 md:py-16">
         <div className="max-w-3xl mx-auto">
           <h2 className="font-display text-2xl sm:text-3xl md:text-4xl font-light text-center mb-10 leading-tight">
             Investing in the Community Around Us
@@ -698,7 +698,7 @@ We want those connections to happen naturally at Mad Hatter.`)}
       <GoldRule />
 
       {/* ═══ FROM THE SECOND CITY TO THE CITY OF SECOND CHANCES ═══ */}
-      <section className="px-6 py-20 md:py-32">
+      <section className="px-6 py-12 md:py-16">
         <div className="max-w-3xl mx-auto">
           <h2 className="font-display text-3xl sm:text-4xl md:text-5xl font-light text-center mb-4 leading-tight">
             From the Second City
@@ -732,7 +732,7 @@ We want those connections to happen naturally at Mad Hatter.`)}
       <GoldRule />
 
       {/* ═══ A MOVEMENT BEYOND OUR FOUR WALLS ═══ */}
-      <section className="px-6 py-20 md:py-28">
+      <section className="px-6 py-12 md:py-16">
         <div className="max-w-3xl mx-auto">
           <h2 className="font-display text-2xl sm:text-3xl md:text-4xl font-light text-center mb-10 leading-tight">
             A Movement That Reaches<br />
@@ -747,7 +747,7 @@ We want those connections to happen naturally at Mad Hatter.`)}
       <GoldRule />
 
       {/* ═══ OUR MANIFESTO ═══ */}
-      <section className="px-6 py-20 md:py-32">
+      <section className="px-6 py-12 md:py-16">
         <div className="max-w-3xl mx-auto">
           <p className="font-mono text-[10px] tracking-[0.35em] uppercase text-gold/60 mb-4 text-center">
             Our Manifesto
@@ -769,7 +769,7 @@ We want those connections to happen naturally at Mad Hatter.`)}
       <GoldRule />
 
       {/* ═══ AN INVITATION ═══ */}
-      <section className="px-6 py-20 md:py-32">
+      <section className="px-6 py-12 md:py-16">
         <div className="max-w-3xl mx-auto">
           <h2 className="font-display text-2xl sm:text-3xl md:text-4xl font-light text-center mb-10 leading-tight">
             An Invitation to Build<br />
@@ -789,7 +789,7 @@ We want those connections to happen naturally at Mad Hatter.`)}
 
       {/* ═══ FOOTER ═══ */}
       <footer className="border-t border-gold/10 mt-8">
-        <div className="max-w-4xl mx-auto px-6 py-20 md:py-28 text-center">
+        <div className="max-w-4xl mx-auto px-6 py-12 md:py-16 text-center">
           <Image
             src="/MH LOGO 2.png"
             alt="Mad Hatter Chicago"
